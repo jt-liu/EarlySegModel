@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints & Weights
+*.pth
+*.pt
+*.ckpt
+
+# Environment / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Data / Outputs
+*.log
+*.json

@@ -3,7 +3,6 @@ torchvision
 timm
 tqdm
 thop
-tensorboardX
 albumentations
 opencv-python
 numpy
@@ -11,7 +10,4 @@ scipy
 scikit-learn
 matplotlib
 pillow
-monai
-# Optional (LoRA fine-tuning)
-peft
-
+nibabel
